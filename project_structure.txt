@@ -1,0 +1,31 @@
+EEG-Classification/
+│
+├── .venv/                  # Virtual environment (don't upload)
+├── .vscode/                # VS Code settings (optional)
+│
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   └── labels/
+│
+├── notebooks/
+│
+├── src/
+│   ├── load_data.py
+│   ├── preprocessing.py
+│   ├── feature_extraction.py
+│   ├── train.py
+│   ├── evaluate.py
+│   └── utils.py
+│
+├── models/
+│
+├── outputs/
+│   ├── figures/
+│   ├── csv/
+│   └── reports/
+│
+├── requirements.txt
+├── README.md
+├── .gitignore
+└── LICENSE
